@@ -1,0 +1,19 @@
+{
+ "cloud": "e088",
+ "sun": "e178",
+ "moon": "e11e",
+ "cloud-sun": "e216",
+ "cloud-moon": "e215",
+ "cloud-rain": "e08e",
+ "cloud-drizzle": "e08a",
+ "cloud-snow": "e090",
+ "cloud-fog": "e214",
+ "cloud-lightning": "e08c",
+ "cloud-sun-rain": "e2fb",
+ "cloud-moon-rain": "e2fa",
+ "droplet": "e0b4",
+ "map-pin": "e111",
+ "book-open": "e05f",
+ "flame": "e0d2",
+ "cloud-hail": "e08b"
+}

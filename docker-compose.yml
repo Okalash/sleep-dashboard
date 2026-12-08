@@ -1,0 +1,30 @@
+# Sleep Dashboard server.
+#
+#   cp .env.example .env      # then put a long random SDASH_KEY in it
+#   docker compose up -d --build
+#
+# The reader reaches it at http://<this machine's LAN IP>:8787
+
+services:
+  sleep-dashboard:
+    build: ./server
+    container_name: sleep-dashboard
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8787:8787"
+    volumes:
+      # A named volume keeps the image's ownership of /data, so the non-root user can write.
+      - sdash-data:/data
+    # Small by design: Pillow drawing, no browser. Keeps a 1 GB board safe for its other services.
+    mem_limit: 128m
+    memswap_limit: 128m
+    cpus: 0.5
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+
+volumes:
+  sdash-data:

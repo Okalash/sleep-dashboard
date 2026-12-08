@@ -1,0 +1,36 @@
+{
+  "title": "Sleep Dashboard",
+  "description": "Weather, calendar and reading progress on the sleep screen.",
+  "version": "0.1.0",
+  "config": { "file": "config.json" },
+  "events": {
+    "reader.session": {
+      "request": {
+        "method": "POST",
+        "url": "{cfg.server}/v1/session",
+        "headers": {
+          "Content-Type": "application/json",
+          "X-Key": "{cfg.key}",
+          "X-Device": "{cfg.device_id}",
+          "X-Book": "{event.book}"
+        },
+        "body": "{\"id\":\"{event.id}\",\"start\":{event.start_time},\"end\":{event.end_time},\"secs\":{event.duration_seconds},\"from\":{event.start_progress_bp},\"to\":{event.end_progress_bp}}"
+      }
+    },
+    "sleep.enter": {
+      "download": {
+        "url": "{cfg.server}/v1/sleep.bmp?{cfg.query}",
+        "headers": {
+          "X-Key": "{cfg.key}",
+          "X-Device": "{cfg.device_id}",
+          "X-Book": "{event.book}",
+          "X-Percent": "{event.percent}",
+          "X-End-Percent": "{event.end_percent}",
+          "X-Title": "{meta.sdash_title}",
+          "X-Author": "{meta.sdash_author}"
+        },
+        "dest": "/sleep.bmp"
+      }
+    }
+  }
+}

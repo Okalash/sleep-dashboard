@@ -1,0 +1,35 @@
+{
+ "reading_now": "LEYENDO AHORA",
+ "today": "hoy",
+ "last7": "últimos 7 días",
+ "in_a_row": "seguidos",
+ "forecast": "Pronóstico",
+ "updated": "Actualizado a las {time}",
+ "credit": "Tiempo: Open-Meteo",
+ "high_low": "Máx. {hi} · Mín. {lo}",
+ "precip": "Lluvia {p} %",
+ "dur_h_m": "{h} h {m} min",
+ "dur_h": "{h} h",
+ "dur_m": "{m} min",
+ "days": {
+  "one": "{n} día",
+  "many": "{n} días",
+  "other": "{n} días"
+ },
+ "no_book": "Abre un libro para ver el progreso",
+ "no_weather": "Tiempo no disponible",
+ "conditions": {
+  "clear": "Despejado",
+  "mainly_clear": "Mayormente despejado",
+  "partly_cloudy": "Parcialmente nublado",
+  "overcast": "Nublado",
+  "fog": "Niebla",
+  "drizzle": "Llovizna",
+  "rain": "Lluvia",
+  "freezing_rain": "Lluvia helada",
+  "snow": "Nieve",
+  "showers": "Chubascos",
+  "snow_showers": "Chubascos de nieve",
+  "thunder": "Tormenta"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "reading_now": "PRÁVĚ ČTU",
+ "today": "dnes",
+ "last7": "posledních 7 dní",
+ "in_a_row": "v řadě",
+ "forecast": "Předpověď",
+ "updated": "Aktualizováno v {time}",
+ "credit": "Počasí: Open-Meteo",
+ "high_low": "Max {hi} · Min {lo}",
+ "precip": "Srážky {p} %",
+ "dur_h_m": "{h} h {m} min",
+ "dur_h": "{h} h",
+ "dur_m": "{m} min",
+ "days": {
+  "one": "{n} den",
+  "few": "{n} dny",
+  "many": "{n} dne",
+  "other": "{n} dní"
+ },
+ "no_book": "Otevřete knihu a uvidíte postup",
+ "no_weather": "Počasí není k dispozici",
+ "conditions": {
+  "clear": "Jasno",
+  "mainly_clear": "Převážně jasno",
+  "partly_cloudy": "Polojasno",
+  "overcast": "Oblačno",
+  "fog": "Mlha",
+  "drizzle": "Mrholení",
+  "rain": "Déšť",
+  "freezing_rain": "Mrznoucí déšť",
+  "snow": "Sníh",
+  "showers": "Přeháňky",
+  "snow_showers": "Sněhové přeháňky",
+  "thunder": "Bouřka"
+ }
+}

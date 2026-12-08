@@ -1,0 +1,36 @@
+{
+ "reading_now": "ЗАРАЗ ЧИТАЮ",
+ "today": "сьогодні",
+ "last7": "за 7 днів",
+ "in_a_row": "поспіль",
+ "forecast": "Прогноз",
+ "updated": "Оновлено о {time}",
+ "credit": "Погода: Open-Meteo",
+ "high_low": "Макс {hi} · Мін {lo}",
+ "precip": "Опади {p}%",
+ "dur_h_m": "{h} год {m} хв",
+ "dur_h": "{h} год",
+ "dur_m": "{m} хв",
+ "days": {
+  "one": "{n} день",
+  "few": "{n} дні",
+  "many": "{n} днів",
+  "other": "{n} дня"
+ },
+ "no_book": "Відкрийте книгу, щоб бачити прогрес",
+ "no_weather": "Погода недоступна",
+ "conditions": {
+  "clear": "Ясно",
+  "mainly_clear": "Переважно ясно",
+  "partly_cloudy": "Мінлива хмарність",
+  "overcast": "Хмарно",
+  "fog": "Туман",
+  "drizzle": "Мряка",
+  "rain": "Дощ",
+  "freezing_rain": "Крижаний дощ",
+  "snow": "Сніг",
+  "showers": "Злива",
+  "snow_showers": "Снігопад",
+  "thunder": "Гроза"
+ }
+}

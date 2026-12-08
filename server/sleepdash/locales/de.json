@@ -1,0 +1,34 @@
+{
+ "reading_now": "AKTUELLES BUCH",
+ "today": "heute",
+ "last7": "letzte 7 Tage",
+ "in_a_row": "in Folge",
+ "forecast": "Vorhersage",
+ "updated": "Aktualisiert {time}",
+ "credit": "Wetter: Open-Meteo",
+ "high_low": "H {hi} · T {lo}",
+ "precip": "Niederschlag {p}%",
+ "dur_h_m": "{h} Std. {m} Min.",
+ "dur_h": "{h} Std.",
+ "dur_m": "{m} Min.",
+ "days": {
+  "one": "{n} Tag",
+  "other": "{n} Tage"
+ },
+ "no_book": "Öffne ein Buch, um den Fortschritt zu sehen",
+ "no_weather": "Wetter nicht verfügbar",
+ "conditions": {
+  "clear": "Klar",
+  "mainly_clear": "Überwiegend klar",
+  "partly_cloudy": "Teilweise bewölkt",
+  "overcast": "Bewölkt",
+  "fog": "Nebel",
+  "drizzle": "Nieselregen",
+  "rain": "Regen",
+  "freezing_rain": "Gefrierender Regen",
+  "snow": "Schnee",
+  "showers": "Schauer",
+  "snow_showers": "Schneeschauer",
+  "thunder": "Gewitter"
+ }
+}
