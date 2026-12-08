@@ -3,7 +3,7 @@
   "title": "Sleep Dashboard",
   "description": "Weather, a month calendar and your reading progress on the sleep screen. Needs your own small server.",
   "author": "Oleksandr Kalachnykov",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mount": "settings",
   "compatibility": {
     "firmware_family": ["crosspoint"],

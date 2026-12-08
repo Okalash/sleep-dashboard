@@ -166,6 +166,13 @@ class Painter:
             s = s[:-1]
         return s.rstrip() + "…"
 
+    def shrink(self, s: str, weight: str, size: float, maxw: float, floor: float = 0.7):
+        """Largest font from size down to size*floor that fits s in maxw (fit() cuts the rest)."""
+        cur = size
+        while cur > size * floor and self.width(s, self.f(weight, cur)) > maxw:
+            cur -= 0.5
+        return self.f(weight, cur)
+
     def wrap(self, s: str, fnt, maxw: float, max_lines: int) -> list[str]:
         words, lines, cur = s.split(), [], ""
         for w in words:
@@ -360,15 +367,18 @@ def reading(p: Painter, sc: Screen, x0: float, x1: float, y: float, max_h: float
             (tr.t("days", n=st.streak_days), tr.t("in_a_row"), True),
         ]
         colw = (ix1 - ix0) / 3
-        fv = p.f("bold", 15 if compact else 18)
-        fl = p.f("regular", 11 if compact else 12)
+        vsize = 15 if compact else 18
+        lsize = 11 if compact else 12
         for i, (v, lab, flame) in enumerate(vals):
             cx = ix0 + colw * i
             tx = cx
             if flame and st.streak_days:
                 p.icon("flame", cx, yy + 1 * s, 15 if compact else 16)
                 tx = cx + 20 * s
-            p.text((tx, yy), p.fit(v, fv, colw - 6 * s - (tx - cx)), fv)
+            maxw = colw - 6 * s - (tx - cx)
+            fv = p.shrink(v, "bold", vsize, maxw)
+            p.text((tx, yy), p.fit(v, fv, maxw), fv)
+            fl = p.shrink(lab, "regular", lsize, colw - 6 * s, 0.85)
             p.text((cx, yy + (20 if compact else 24) * s), p.fit(lab, fl, colw - 6 * s), fl, DARK)
         yy += (36 if compact else 40) * s
         chart_h = 58 * s
