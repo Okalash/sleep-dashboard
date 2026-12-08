@@ -13,7 +13,7 @@ Portrait and landscape layouts, X4 and X3 screens, four grey levels. Languages: 
 
 ## Requirements
 
-- A server the reader can reach on your network: the Docker image runs on a Raspberry Pi or Orange Pi with 1 GB of RAM (about 60 MB used).
+- A server the reader can reach on your network: the Docker image runs on a Raspberry Pi or Orange Pi with 1 GB of RAM (about 40 MB used).
 - Sleep Screen set to **Custom** on the reader.
 
 ## Setup

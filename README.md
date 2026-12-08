@@ -2,6 +2,18 @@
 
 Weather, a month calendar and your reading progress on the sleep screen of a CrossPoint e-reader (Xteink X4, X3), drawn by a small server you run yourself.
 
+<p align="center">
+  <img src="docs/photo-x4.jpg" alt="Sleep Dashboard on an Xteink X4" width="420">
+</p>
+
+| Portrait, X4 | Portrait, X3 (German) |
+|---|---|
+| <img src="docs/portrait-en.png" alt="Portrait layout in English" width="300"> | <img src="docs/portrait-de-x3.png" alt="Portrait layout in German on X3" width="300"> |
+
+**Landscape** (follows the reader's reading orientation):
+
+<img src="docs/landscape-uk.png" alt="Landscape layout in Ukrainian" width="600">
+
 - Current weather, the next four hours and a three-day forecast from [Open-Meteo](https://open-meteo.com/)
 - The month with today marked
 - The book you are reading, percent read, minutes today, the last 7 days and your reading streak
